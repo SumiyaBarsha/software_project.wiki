@@ -8,7 +8,9 @@
 </td>
 <td>
 
-![2](https://github.com/SumiyaBarsha/software_project/assets/74502973/06846ab7-f771-4010-90f7-618547f38ab8)
+
+![222](https://github.com/SumiyaBarsha/software_project/assets/74502973/fd841a29-16ed-4e06-a558-79fd31b30023)
+
 
 </td>
 </tr>
