@@ -35,11 +35,14 @@
 
 
 
-#Important Links:
+# Important Links:
+
 
 
 #Final Project Video:
-[full app video]([final App video](https://drive.google.com/file/d/1OugjsEwguU78J4QrsYNOF5yrQk6Uly6S/view?usp=drive_link))
 
-#UNIT testing,UI testing:
+[Final Cardiac Recorder App video](https://drive.google.com/file/d/1OugjsEwguU78J4QrsYNOF5yrQk6Uly6S/view?usp=drive_link)
+
+
+# UNIT testing,UI testing:
 
