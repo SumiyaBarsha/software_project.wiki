@@ -39,6 +39,11 @@
 
 # Important Links:
 
+*  
+
+*  [UML Diagram](https://github.com/SumiyaBarsha/software_project/blob/master/UML%20diagram.png)
+
+* [MockUp design](https://github.com/SumiyaBarsha/software_project/blob/master/mockup%20design.png) 
 
 
 #Final Project Video:
@@ -46,5 +51,9 @@
 [Final Cardiac Recorder App video](https://drive.google.com/file/d/1OugjsEwguU78J4QrsYNOF5yrQk6Uly6S/view?usp=drive_link)
 
 
-# UNIT testing,UI testing:
+# UNIT testing, UI testing:
+
+*  [UNIT TESTING](https://drive.google.com/file/d/1LE5tyxCQ0201S87mE0HhU3RQU_05ozAO/view?usp=drive_link)
+
+
 
