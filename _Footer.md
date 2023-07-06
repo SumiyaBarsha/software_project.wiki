@@ -57,5 +57,7 @@
 
 *  [UNIT TESTING](https://drive.google.com/file/d/1LE5tyxCQ0201S87mE0HhU3RQU_05ozAO/view?usp=drive_link)
 
+*  [UI TEST](https://drive.google.com/file/d/1PF-GjRhRxuEyT4zgQd3u96wR3DoUw6On/view?usp=drive_link)
+
 
 
