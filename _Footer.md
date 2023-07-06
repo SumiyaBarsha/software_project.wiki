@@ -39,7 +39,7 @@
 
 # Important Links:
 
-*  
+*  [Task Distribution](https://github.com/SumiyaBarsha/software_project/blob/master/Task%20Distribution.png)
 
 *  [JavaDoc](https://github.com/SajjadSadi074/labB1)
 
@@ -50,7 +50,7 @@
 
 #Final Project Video:
 
-[Final Cardiac Recorder App video](https://drive.google.com/file/d/1OugjsEwguU78J4QrsYNOF5yrQk6Uly6S/view?usp=drive_link)
+[Final Cardiac Recorder App video](https://drive.google.com/file/d/1P4BN939DnmoAnEiVm5GbuRlmgswx9fZC/view?usp=drive_link)
 
 
 # UNIT testing, UI testing:
