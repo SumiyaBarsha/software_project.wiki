@@ -41,7 +41,7 @@
 
 *  [Task Distribution](https://github.com/SumiyaBarsha/software_project/blob/master/Task%20Distribution.png)
 
-*  [JavaDoc](https://github.com/SajjadSadi074/labB1)
+*  [JavaDoc](https://rawcdn.githack.com/SajjadSadi074/labB1/cf98efc8eaf15ffa614aa2e995282d807d197819/JavaDoc/index.html)
 
 *  [UML Diagram](https://github.com/SumiyaBarsha/software_project/blob/master/UML%20diagram.png)
 
