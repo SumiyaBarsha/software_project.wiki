@@ -1,19 +1,6 @@
 # Team Members
 <table>
-<tr>
-<td>
 
-![1](https://github.com/SumiyaBarsha/software_project/assets/74502973/c7085660-6765-4a21-8fdf-3dc411d70e1f)
-
-</td>
-<td>
-
-
-![222](https://github.com/SumiyaBarsha/software_project/assets/74502973/fd841a29-16ed-4e06-a558-79fd31b30023)
-
-
-</td>
-</tr>
 <tr>
 <td>Sumiya Islam Barsha</td>
 <td>Sajjad Hossain Sadi</td>
